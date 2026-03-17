@@ -1,0 +1,3 @@
+"""
+MiniClaw Tests
+"""

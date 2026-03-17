@@ -1,0 +1,16 @@
+# Core dependencies
+anthropic>=0.20.0
+openai>=1.0.0
+docker>=7.0.0
+croniter>=2.0.0
+httpx>=0.25.0
+
+# Channel dependencies (install as needed)
+itchat-uos>=1.5.0      # For WeChat support
+lark-oapi>=1.0.0       # For Feishu support
+python-telegram-bot>=20.0  # For Telegram support
+discord.py>=2.3.0      # For Discord support
+
+# Optional: For better CLI experience
+# prompt-toolkit>=3.0.0
+# rich>=13.0.0
